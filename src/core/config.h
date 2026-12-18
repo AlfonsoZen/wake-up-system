@@ -1,5 +1,8 @@
 #pragma once
 
+// Credenciales reales (gitignored). Plantilla: secrets.example.h
+#include "core/secrets.h"
+
 // =====================================================================
 // Pinout
 // =====================================================================
@@ -22,19 +25,9 @@
 // Wi-Fi / Alexa (SinricPro)
 // =====================================================================
 
-#define WIFI_SSID "mi-ssid"
-#define WIFI_PASSWORD "mi-password"
-
-// Credenciales de la cuenta SinricPro (portal.sinric.pro -> Credentials).
-// Son las mismas para todos los dispositivos de la cuenta.
-#define SINRICPRO_APP_KEY "00000000-0000-0000-0000-000000000000"
-#define SINRICPRO_APP_SECRET "00000000-0000-0000-0000-000000000000-00000000-0000-0000-0000-000000000000"
-
-// Device ID de cada "Switch" creado en el dashboard de SinricPro. Cada uno
-// es un alias independiente para Alexa (ej. "Computadora", "PC",
-// "Mamalona"), pero todos disparan el mismo encendido del relevador.
-// Agregar mas IDs aqui cuando se creen mas alias en el dashboard.
-#define SINRICPRO_DEVICE_IDS { "000000000000000000000000" } // "Computadora"
+// WIFI_SSID, WIFI_PASSWORD, SINRICPRO_APP_KEY, SINRICPRO_APP_SECRET y
+// SINRICPRO_DEVICE_IDS viven en src/core/secrets.h, que NO se versiona.
+// Antes estaban aqui en claro, en un repo publico. No regresarlos.
 
 // =====================================================================
 // Audio / I2S
